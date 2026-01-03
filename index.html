@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Friends Restaurant</title>
+    <style>
+        body {
+            margin:0;
+            font-family: Arial, sans-serif;
+            background-image: url("restaurant.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .overlay {
+            background-color: rgba(255, 255, 255, 0.4);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .top {
+            text-align: center;
+        }
+        .categories {
+            list-style: none;
+            padding: 0;
+        }
+        .categories li {
+            display: inline-block;
+            margin: 12px 0;
+        }
+        .categories a {
+            color: darkblue;
+            background-color: mediumorchid;
+            padding: 8px 16px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+    
+        }
+        .categories a:hover {
+            background-color: darkgreen;
+            color:white;
+        }
+        .menu {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .item {
+            border: 1px solid #ccc;
+            padding: 10px;
+            width: 200px;
+            text-align: center;
+            background: white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .item img {
+            width: 180px;
+            height: 120px;
+            object-fit: cover;
+        }
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+        /* Restaurant title */
+.top h1 {
+    color: blanchedalmond;         
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* Categories title */
+.top h2 {
+    color: rgb(139, 0, 83);         
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+    </style>
+</head>
+<body>
+
+    <div class="overlay">
+    <div class="top" id="top">
+
+    <h1 color="darkblue">Friends Party Restaurant</h1>
+
+    <!-- Category Links -->
+    <h2 color="red">Categories</h2>
+    <ul class="categories">
+        <li><a href="#veg">Vegetarian</a></li><br>
+        <li><a href="#nonveg">Non-Vegetarian</a></li><br>
+        <li><a href="#desserts">Desserts</a></li><br>
+        <li><a href="#fastfoods">Fast Foods</a></li><br>
+        <li><a href="#softdrinks">Soft Drinks</a></li>
+    </ul>
+        </div>
+
+    <hr>
+
+    <!-- Vegetarian -->
+    <h2 id="veg">Vegetarian Items</h2>
+    <div class="menu">
+        <div class="item">
+            <img src="paneer.jpg" alt="Paneer Butter Masala">
+            <h4>Paneer Butter Masala</h4>
+            <p class="price">₹180</p>
+        </div>
+
+        <div class="item">
+            <img src="veg_biryani.jpg" alt="Veg Biryani">
+            <h4>Veg Biryani</h4>
+            <p class="price">₹150</p>
+        </div>
+        <div class="item">
+            <img src="mushroom.jpg" alt="Mushroom Masala">
+            <h4>Mushroom Masala</h4>
+            <p class="price">₹200</p>
+        </div>
+        <div class="item">
+            <img src="chole.jpg" alt="Chole Bhature">
+            <h4>Chole Bhature</h4>
+            <p class="price">₹130</p>
+        </div>
+        <div class="item">
+            <img src="veg_platter.jpg" alt="Veg Platter">
+            <h4>Veg Platter</h4>
+            <p class="price">₹140</p>
+        </div>
+    </div>
+    <a href="#top">Back to top</a>
+    <br><br>
+
+    <hr>
+
+    <!-- Non-Vegetarian -->
+    <h2 id="nonveg">Non-Vegetarian Items</h2>
+    <div class="menu">
+        <div class="item">
+            <img src="chicken_curry.jpg" alt="Chicken Curry">
+            <h4>Chicken Curry</h4>
+            <p class="price">₹220</p>
+        </div>
+
+        <div class="item">
+            <img src="mutton_biryani.jpg" alt="Mutton Biryani">
+            <h4>Mutton Biryani</h4>
+            <p class="price">₹280</p>
+        </div>
+        <div class="item">
+            <img src="fish_fry.jpg" alt="Fish Fry">
+            <h4>Fish Fry</h4>
+            <p class="price">₹250</p>
+            </div>
+        <div class="item">
+            <img src="prawn_masala.jpg" alt="Prawn Masala">
+            <h4>Prawn Masala</h4>
+            <p class="price">₹300</p>
+        </div>
+        <div class="item">
+            <img src="egg_curry.jpg" alt="Egg Curry">
+            <h4>Egg Curry</h4>
+            <p class="price">₹160</p>
+            </div>
+    </div>
+    <a href="#top">Back to top</a>
+    <br><br>
+
+    <hr>
+
+    <!-- Desserts -->
+    <h2 id="desserts">Desserts</h2>
+    <div class="menu">
+        <div class="item">
+            <img src="ice_cream.jpg" alt="Ice Cream">
+            <h4>Ice Cream</h4>
+            <p class="price">₹90</p>
+        </div>
+
+        <div class="item">
+            <img src="gulab_jamun.jpg" alt="Gulab Jamun">
+            <h4>Gulab Jamun</h4>
+            <p class="price">₹70</p>
+        </div>
+        <div class="item">
+            <img src="rasgulla.jpg" alt="Rasgulla">
+            <h4>Rasgulla</h4>
+            <p class="price">₹80</p>
+        </div>
+        <div class="item">
+            <img src="brownie.jpg" alt="Chocolate Brownie">
+            <h4>Chocolate Brownie</h4>
+            <p class="price">₹110</p>
+            </div>
+            <div class="item">
+            <img src="fruit_salad.jpg" alt="Fruit Salad">
+            <h4>Fruit Salad</h4>
+            <p class="price">₹100</p>
+            </div>
+    </div>
+    <a href="#top">Back to top</a>
+    <br><br>
+    <hr>
+
+    <h2 id="fastfoods">Fast Foods</h2>
+    <div class="menu">
+        <div class="item">
+            <img src="burger.jpg" alt="Burger">
+            <h4>Burger</h4>
+            <p class="price">₹120</p>
+        </div>
+
+        <div class="item">
+            <img src="fries.jpg" alt="French Fries">
+            <h4>French Fries</h4>
+            <p class="price">₹80</p>
+        </div>
+        <div class="item">
+            <img src="pizza.jpg" alt="Pizza">
+            <h4>Pizza</h4>
+            <p class="price">₹250</p>
+            </div>
+        <div class="item">
+            <img src="sandwich.jpg" alt="Sandwich">
+            <h4>Sandwich</h4>
+            <p class="price">₹100</p>
+        </div>
+        <div class="item">
+            <img src="panipuri.jpg" alt="PaniPuri"> 
+            <h4>PaniPuri</h4>
+            <p class="price">₹70</p>
+        </div>
+    </div>
+    <a href="#top">Back to top</a>
+    <br><br>
+    <hr>
+    <h2 id="softdrinks">Soft Drinks</h2>
+    <div class="menu">
+        <div class="item">
+            <img src="cola.jpg" alt="Cola Drink">
+            <h4>Cola Drink</h4>
+            <p class="price">₹50</p>
+        </div>
+
+        <div class="item">
+            <img src="lemonade.jpg" alt="Lemonade">
+            <h4>Lemonade</h4>
+            <p class="price">₹40</p>
+        </div>
+        <div class="item">
+            <img src="orange_juice.jpg" alt="Orange Juice">
+            <h4>Orange Juice</h4>
+            <p class="price">₹60</p>
+        </div>
+        <div class="item">
+            <img src="milkshake.jpg" alt="Milkshake">
+            <h4>Milkshake</h4>
+            <p class="price">₹70</p>
+        </div>
+        <div class="item">
+            <img src="iced_tea.jpg" alt="Iced Tea">
+            <h4>Iced Tea</h4>
+            <p class="price">₹50</p>
+        </div>
+    </div>
+    <a href="#top">Back to top</a>
+    <br><br>
+</div>
+</body>
+</html>
